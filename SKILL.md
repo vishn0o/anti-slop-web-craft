@@ -1,11 +1,11 @@
 ---
 name: anti-slop-web-craft
-description: "Design, plan, copywrite, audit, optimize, and build bespoke websites without AI slop. Use whenever the user wants to vibecode, design, build, review, audit, optimize, or polish a website, landing page, or web app for launch, or asks to remove generic AI templates, three-column grids, stock heroes, dead code, and buzzword copy."
+description: "Design, build, and audit websites. Use when the user wants a site or landing page made, copy written, an existing site cleaned up before launch, or help with performance, accessibility, and SEO."
 ---
 
 # anti-slop-web-craft
 
-A discipline-first workflow for designing, writing, building, and pre-launch auditing websites so they are bespoke, fast, accessible, and ready for production rather than generic AI-generated templates.
+A way of working on websites that puts real content first and checks the result before it ships. The point is to make something that fits the project, loads fast, and works for people — not a page assembled from generic templates.
 
 ## When to Use
 
@@ -15,7 +15,7 @@ A discipline-first workflow for designing, writing, building, and pre-launch aud
 
 ## Core Philosophy
 
-AI slop happens when a website is generated instead of designed: generic hero sections, predictable three-column feature grids, gratuitous animations, bloated boilerplate code, and vague buzzword copy. Avoid this by keeping content before layout, subtraction over addition, and verifiable engineering quality before shipping.
+AI slop happens when a website is generated instead of designed: generic hero sections, predictable three-column feature grids, gratuitous animations, bloated boilerplate code, and vague buzzword copy. So: content before layout, cut what doesn't earn its place, and check the work before shipping.
 
 ## Mode 1: Building From Scratch (Discovery to Code)
 
