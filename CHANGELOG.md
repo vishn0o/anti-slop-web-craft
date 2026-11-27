@@ -14,7 +14,7 @@ Semantic Versioning.
 - Cross-platform installer with global and project scope for OpenCode, Claude Code, Codex, Antigravity, and Hermes.
 - Thin per-agent install wrappers for shell and PowerShell.
 - Installation instructions for the `skills` CLI and skills.sh.
-- Worked examples: copy rewrites and a sample pre-launch audit report.
+- Grounded-copy rules in the README and a worked sample pre-launch audit report.
 - MIT license.
 
 [1.0.0]: https://github.com/vishn0o/anti-slop-web-craft/releases/tag/v1.0.0
