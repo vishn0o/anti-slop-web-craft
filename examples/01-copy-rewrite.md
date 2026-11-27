@@ -1,20 +1,3 @@
-# Copy rewrites: buzzword to grounded
-
-The test for a line of copy is simple: can a visitor verify it from the page?
-If not, it is decoration. Each rewrite below names something observable — an
-action, a number, a material, a time, a limit.
-
-| Generic (cut this) | Grounded (write this) | Why |
-| --- | --- | --- |
-| "Elevate your workflow with our next-generation platform" | "Turn a folder of Markdown files into a searchable docs site" | Names the input and the output. No adjectives needed. |
-| "A seamless experience for all your cycling needs" | "Book a repair slot in under a minute. No account needed." | States the visitor's action and the friction removed. |
-| "Dive into a world of possibilities" | "Read the 5-minute setup guide" | Replaces an invitation with a next step and a time cost. |
-| "Our passionate team is dedicated to excellence" | "Two mechanics, both certified, at the bench since 2011" | A verifiable fact beats a claim about attitude. |
-| "Innovative solutions for modern challenges" | "Same-day hydraulic brake bleeds and cassette swaps" | The service is the differentiator, not the adjective. |
-| "Unlock the power of your data" | "Export everything as CSV with one click" | Describes the button that exists. |
-| "Beautifully designed, thoughtfully crafted" | "Set in Söhne and Georgia. No stock photography." | Concrete choices signal intent better than praise. |
-| "Trusted by thousands worldwide" | "1,240 repairs logged since March 2023" | A precise, smaller number is more credible than a vague large one. |
-
 ## Rules behind the rewrites
 
 1. **Lead with the visitor's job.** The first line answers "what can I do here?", not "who are we?".
